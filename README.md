@@ -8,7 +8,7 @@
 
 🚀 **Launching / تاریخ لانچ: 15th of this month (شمسی)**
 
-[Website](https://mineprofit.tech/)
+[Website](https://mineprofit.tech/) · [Kovelar Group](https://kovelargroup.com/)
 
 </div>
 
